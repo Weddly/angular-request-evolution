@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "coding-train": {
+    "get-evolution": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "coding-train:build:production"
+              "buildTarget": "get-evolution:build:production"
             },
             "development": {
-              "buildTarget": "coding-train:build:development"
+              "buildTarget": "get-evolution:build:development"
             }
           },
           "defaultConfiguration": "development"
